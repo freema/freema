@@ -39,9 +39,9 @@ a hosting platform for agent-built apps, a web 3D engine and a pixel-art game po
 **Latest writing**
 
 <!-- BLOG-POST-LIST:START -->
+- [A walker, a horse, a car and a flying ray: movement in a WebGL2 engine where everything is code](https://dev.to/freema/a-walker-a-horse-a-car-and-a-flying-ray-movement-in-a-webgl2-engine-where-everything-is-code-14eg)
 - [Rivers that cannot run uphill: procedural rivers, lakes and waterfalls in plain WebGL2](https://dev.to/freema/rivers-that-cannot-run-uphill-procedural-rivers-lakes-and-waterfalls-in-plain-webgl2-48bn)
 - [Farther Shore: a live WebGL2 demo where the whole planet is one seed](https://dev.to/freema/farther-shore-a-live-webgl2-demo-where-the-whole-planet-is-one-seed-3c3i)
-- [This isn&#39;t Three.js. This world is code. Meet Wallhammer Web.](https://dev.to/freema/this-isnt-threejs-this-world-is-code-meet-wallhammer-web-19j)
 <!-- BLOG-POST-LIST:END -->
 
 🌐 [tomasgrasl.cz](https://www.tomasgrasl.cz) · ✍️ [dev.to](https://dev.to/freema) · 💬 [/dev/null](https://dev-null.sh/@freema) · 🦋 [Bluesky](https://bsky.app/profile/grasl.bsky.social) · 𝕏 [@GraslT](https://x.com/GraslT)
