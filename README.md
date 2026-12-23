@@ -39,9 +39,9 @@ a hosting platform for agent-built apps, a web 3D engine and a pixel-art game po
 **Latest writing**
 
 <!-- BLOG-POST-LIST:START -->
+- [From 6 to 58 fps on a budget phone: what actually cost the time](https://dev.to/freema/from-6-to-58-fps-on-a-budget-phone-what-actually-cost-the-time-1alh)
 - [Wallhammer Web 0.12.0: units in the names, weather by name](https://dev.to/freema/wallhammer-web-0120-units-in-the-names-weather-by-name-5ekm)
 - [A distant tree should get simpler, not disappear](https://dev.to/freema/a-distant-tree-should-get-simpler-not-disappear-b23)
-- [Middle management as we knew it is gone. I&#39;m a coach now.](https://dev.to/freema/middle-management-as-we-knew-it-is-gone-im-a-coach-now-4nae)
 <!-- BLOG-POST-LIST:END -->
 
 🌐 [tomasgrasl.cz](https://www.tomasgrasl.cz) · ✍️ [dev.to](https://dev.to/freema) · 💬 [/dev/null](https://dev-null.sh/@freema) · 🦋 [Bluesky](https://bsky.app/profile/grasl.bsky.social) · 𝕏 [@GraslT](https://x.com/GraslT)
